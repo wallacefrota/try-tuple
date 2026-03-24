@@ -1,0 +1,62 @@
+{
+  "name": "try-tuple",
+  "version": "1.0.0",
+  "description": "Go-style error handling for TypeScript. Never write try/catch again.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "author": "Wallace Frota",
+  "issues": "https://github.com/wallacefrota/try-tuple/issues",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist",
+    "lint": "eslint src/",
+    "eslint:fix": "eslint src/ --fix"
+  },
+  "keywords": [
+    "try-catch",
+    "error-handling",
+    "go-style",
+    "result",
+    "safe",
+    "async",
+    "promise",
+    "typescript",
+    "tuple",
+    "wrapper",
+    "no-throw",
+    "functional"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "typescript-eslint": "^8.57.2",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
